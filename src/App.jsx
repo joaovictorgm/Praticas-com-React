@@ -9,6 +9,7 @@ import Pai from './components/Pai'
 import Descricao from './components/Descricao'
 import Cachorro from './components/Cachorro'
 import Counter from './components/Counter'
+import Counter1 from './components/Counter1'
 
 
 
@@ -25,6 +26,7 @@ function App() {
      <Descricao nome="Joao" idade={27}/>
      <Cachorro nome="Bond" raca="Buldog"/>
      <Counter></Counter>
+     <Counter1></Counter1>
     
     </>
   )
