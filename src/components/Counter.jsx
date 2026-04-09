@@ -7,6 +7,7 @@ function Counter() {
     <div>
       <p>você clicou {count} vezes</p>
       <button onClick={() => setCount(count + 1)}>Clique aqui</button>
+      <button onClick={() => setCount(count - 1)}>Clique aqui</button>
     </div>
   )
 }
