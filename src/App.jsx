@@ -10,6 +10,7 @@ import Descricao from './components/Descricao'
 import Cachorro from './components/Cachorro'
 import Counter from './components/Counter'
 import Counter1 from './components/Counter1'
+import UserInfoForm from './components/UserInfoForm'
 
 
 
@@ -27,6 +28,7 @@ function App() {
      <Cachorro nome="Bond" raca="Buldog"/>
      <Counter></Counter>
      <Counter1></Counter1>
+     <UserInfoForm></UserInfoForm>
     
     </>
   )
